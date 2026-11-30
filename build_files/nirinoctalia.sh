@@ -50,6 +50,6 @@ EOF
 
 systemctl enable greetd.service
 
-/usr/share/noctalia-greeter/setup_greetd_pam.sh
-rm -f /etc/pam.d/greetd.bak.noctalia.*
-grep -q 'pam_systemd.so' /etc/pam.d/greetd
+#/usr/share/noctalia-greeter/setup_greetd_pam.sh
+#rm -f /etc/pam.d/greetd.bak.noctalia.*
+#grep -q 'pam_systemd.so' /etc/pam.d/greetd
