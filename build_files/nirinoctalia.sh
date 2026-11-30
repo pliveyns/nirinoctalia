@@ -28,7 +28,7 @@ dnf5 -y install --setopt=install_weak_deps=False \
 # Add Terra
 dnf5 -y install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release
 dnf5 -y install terra-release-extras || true
-dnf5 config-manager setopt "terra*".enabled=0
+#dnf5 config-manager setopt "terra*".enabled=0
 
 dnf5 -y install --setopt=install_weak_deps=False \
   noctalia \
