@@ -12,8 +12,12 @@ dnf5 -y copr disable lihaohong/yazi
 # Install Applications
 #
 dnf5 -y install \
-  allacritty \
+  alacritty \
   kitty \
   cava \
-  usbutils \
-  bluez
+  just \
+  gum \
+  fzf \
+  zsh \
+  fastfetch \
+  rclone
