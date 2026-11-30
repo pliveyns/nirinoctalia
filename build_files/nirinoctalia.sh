@@ -34,12 +34,12 @@ dnf5 -y install --setopt=install_weak_deps=False \
   noctalia \
   luciole-nightly \
   noctalia-greeter
+greetd
 
 dnf5 config-manager setopt "terra*".enabled=0
 
 mkdir -p /etc/greetd
 cat >/etc/greetd/config.toml <<'EOF'
-# Written by build/60-niri-noctalia.sh. Replaced on every image update.
 [terminal]
 vt = 1
 
@@ -48,8 +48,8 @@ command = "/usr/bin/noctalia-greeter-session"
 user = "greetd"
 EOF
 
+systemctl enable greetd.service
+
 /usr/share/noctalia-greeter/setup_greetd_pam.sh
 rm -f /etc/pam.d/greetd.bak.noctalia.*
 grep -q 'pam_systemd.so' /etc/pam.d/greetd
-
-systemctl enable greetd.service
