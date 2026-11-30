@@ -8,3 +8,12 @@ dnf5 -y copr enable lihaohong/yazi
 dnf5 -y install --setopt=install_weak_deps=False \
   yazi
 dnf5 -y copr disable lihaohong/yazi
+
+# Install Applications
+#
+dnf5 -y install \
+  allacritty \
+  kitty \
+  cava \
+  usbutils \
+  bluez
