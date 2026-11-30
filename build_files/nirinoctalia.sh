@@ -34,3 +34,7 @@ dnf5 -y install --setopt=install_weak_deps=False \
   noctalia \
   luciole-nightly \
   noctalia-greeter
+
+dnf5 config-manager setopt "terra*".enabled=0
+
+systemctl enable greetd.service
