@@ -21,7 +21,7 @@ dnf5 -y install --setopt=install_weak_deps=False \
   xdg-desktop-portal-gtk \
   xdg-desktop-portal-gnome \
   oo7-portal \
-  pam-oo7 \
+  pam_oo7 \
   oo7-cli \
   gnome-control-center
 
