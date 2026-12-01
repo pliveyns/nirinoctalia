@@ -20,4 +20,14 @@ dnf5 -y install \
   fzf \
   zsh \
   fastfetch \
-  rclone
+  rclone \
+  jq \
+  zellij \
+  file-roller \
+  udiskie \
+  neovim \
+  git \
+  atuin \
+  lazygit \
+  chezmoi \
+  zoxide

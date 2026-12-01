@@ -23,7 +23,12 @@ dnf5 -y install --setopt=install_weak_deps=False \
   oo7-portal \
   pam_oo7 \
   oo7-cli \
-  gnome-control-center
+  gnome-control-center \
+  adw-gtk3-theme \
+  nm-connection-editor \
+  system-config-printer \
+  adwaita-icon-theme \
+  qt6ct
 
 ### Install Noctalia
 
@@ -51,7 +56,3 @@ user = "greetd"
 EOF
 
 systemctl enable greetd.service
-
-#/usr/share/noctalia-greeter/setup_greetd_pam.sh
-#rm -f /etc/pam.d/greetd.bak.noctalia.*
-#grep -q 'pam_systemd.so' /etc/pam.d/greetd
