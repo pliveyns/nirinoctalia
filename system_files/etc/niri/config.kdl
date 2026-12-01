@@ -496,10 +496,10 @@ binds {
     // ...
 
     // Move a column to a new workspace inserted right below or above the current one.
-    Mod+Ctrl+Shift+Page_Down { move-column-to-new-workspace-below; }
-    Mod+Ctrl+Shift+Page_Up   { move-column-to-new-workspace-above; }
-    Mod+Ctrl+Shift+U         { move-column-to-new-workspace-below; }
-    Mod+Ctrl+Shift+I         { move-column-to-new-workspace-above; }
+    //Mod+Ctrl+Shift+Page_Down { move-column-to-new-workspace-below; }
+    //Mod+Ctrl+Shift+Page_Up   { move-column-to-new-workspace-above; }
+    //Mod+Ctrl+Shift+U         { move-column-to-new-workspace-below; }
+    //Mod+Ctrl+Shift+I         { move-column-to-new-workspace-above; }
 
     // Move the whole workspace up or down in the workspace list.
     // Useful to put workspaces together to switch back and forth with one bind.
