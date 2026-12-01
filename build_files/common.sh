@@ -22,7 +22,6 @@ dnf5 -y install \
   fastfetch \
   rclone \
   jq \
-  zellij \
   file-roller \
   udiskie \
   neovim \
