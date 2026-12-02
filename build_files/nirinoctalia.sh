@@ -44,15 +44,3 @@ dnf5 -y install \
 greetd
 
 dnf5 config-manager setopt "terra*".enabled=0
-
-mkdir -p /etc/greetd
-cat >/etc/greetd/config.toml <<'EOF'
-[terminal]
-vt = 1
-
-[default_session]
-command = "/usr/bin/noctalia-greeter-session"
-user = "greetd"
-EOF
-
-systemctl enable greetd.service

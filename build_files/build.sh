@@ -12,3 +12,7 @@ cp -avf "/ctx/system_files"/. /
 ### Install Niri and Noctalia
 
 /ctx/nirinoctalia.sh
+
+### Handle systemd services
+
+/ctx/services.sh
