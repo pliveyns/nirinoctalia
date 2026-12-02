@@ -11,7 +11,7 @@ dnf5 -y copr disable yalter/niri
 
 ### Install Necessary Packages
 
-dnf5 -y install --setopt=install_weak_deps=False \
+dnf5 -y install \
   libwayland-server \
   libdisplay-info \
   libseat \
@@ -37,7 +37,7 @@ dnf5 -y install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/te
 dnf5 -y install terra-release-extras || true
 #dnf5 config-manager setopt "terra*".enabled=0
 
-dnf5 -y install --setopt=install_weak_deps=False \
+dnf5 -y install \
   noctalia \
   luciole-nightly \
   noctalia-greeter
