@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 COPY system_files /system_files
 
-COPY --from=ghcr.io/ublue-os/brew:latest /system_files /
+COPY --from=ghcr.io/ublue-os/brew:latest /system_files /ctx
 
 # Base Image
 FROM ghcr.io/ublue-os/base-main:latest
