@@ -3,6 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 COPY system_files /system_files
 
+COPY --from=ghcr.io/projectbluefin/common:latest /system_files /system_files
 COPY --from=ghcr.io/ublue-os/brew:latest /system_files /system_files
 
 # Base Image
